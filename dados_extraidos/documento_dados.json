@@ -1,0 +1,39 @@
+{
+  "arquivo_original": "documento.pdf",
+  "hash_arquivo": "a50668c5d3e9758cf7ea03986f1276f9",
+  "timestamp_processamento": "2025-09-19T23:18:10.313528",
+  "metadados_pdf": {
+    "total_paginas": 1,
+    "metadata": {
+      "CreationDate": "D:20250918232013",
+      "Creator": "PDFium",
+      "Producer": "PDFium"
+    }
+  },
+  "dados_extraidos": {
+    "erro": "JSON inválido: Extra data: line 16 column 1 (char 440)"
+  },
+  "validacao": {
+    "status": "ok",
+    "alertas": []
+  },
+  "total_tabelas": 1,
+  "tabelas": [
+    {
+      "pagina": 1,
+      "tabela_id": 1,
+      "dados": [
+        [
+          "BRIGITTE MARIE HELENE R ADAM VAN EYLL"
+        ],
+        [
+          "CRM 32040 - CLINICA MEDICA"
+        ]
+      ],
+      "linhas": 2,
+      "colunas": 1
+    }
+  ],
+  "processamento_local": true,
+  "lgpd_compliant": true
+}

@@ -1,0 +1,52 @@
+2025-09-18 23:59:20,718 - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-18 23:59:20,719 - INFO - 🚀 Iniciando processamento em lote...
+2025-09-18 23:59:20,719 - WARNING - Nenhum PDF encontrado na pasta pdfs_input/
+2025-09-19 00:00:05,376 - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-19 00:01:11,359 - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-19 00:01:11,359 - INFO - 🚀 Iniciando processamento em lote...
+2025-09-19 00:01:11,359 - INFO - 🔍 Processando: documento.pdf
+2025-09-19 00:01:11,360 - INFO - Extraindo texto de: pdfs_input/documento.pdf
+2025-09-19 00:01:11,380 - INFO - Processando com Ollama...
+2025-09-19 00:01:38,508 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-09-19 00:01:38,509 - WARNING - JSON não encontrado na resposta
+2025-09-19 00:01:38,509 - INFO - ✅ Processado: documento.pdf
+2025-09-19 22:05:14,819 - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-19 22:05:14,820 - INFO - 🚀 Iniciando processamento em lote...
+2025-09-19 22:05:14,821 - INFO - 🔍 Processando: documento.pdf
+2025-09-19 22:05:14,821 - INFO - Extraindo texto de: pdfs_input/documento.pdf
+2025-09-19 22:05:14,848 - INFO - Processando com Ollama...
+2025-09-19 22:05:56,641 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-09-19 22:05:56,657 - WARNING - JSON não encontrado na resposta
+2025-09-19 22:05:56,663 - INFO - ✅ Processado: documento.pdf
+2025-09-19 23:03:00,564 - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-19 23:03:00,565 - INFO - 🚀 Iniciando processamento em lote...
+2025-09-19 23:03:00,565 - INFO - 🔍 Processando: documento.pdf
+2025-09-19 23:03:00,565 - INFO - Extraindo texto de: pdfs_input/documento.pdf
+2025-09-19 23:03:00,584 - INFO - Processando com Ollama...
+2025-09-19 23:03:01,625 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-09-19 23:03:01,625 - WARNING - JSON não encontrado na resposta
+2025-09-19 23:03:01,627 - INFO - ✅ Processado: documento.pdf
+2025-09-19 23:03:12,535 - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-19 23:03:12,535 - INFO - 🚀 Iniciando processamento em lote...
+2025-09-19 23:03:12,535 - INFO - 🔍 Processando: documento.pdf
+2025-09-19 23:03:12,535 - INFO - Extraindo texto de: pdfs_input/documento.pdf
+2025-09-19 23:03:12,555 - INFO - Processando com Ollama...
+2025-09-19 23:03:13,231 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-09-19 23:03:13,231 - WARNING - JSON não encontrado na resposta
+2025-09-19 23:03:13,232 - INFO - ✅ Processado: documento.pdf
+2025-09-19 23:14:32,669 - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-19 23:14:32,670 - INFO - 🚀 Iniciando processamento em lote...
+2025-09-19 23:14:32,671 - INFO - 🔍 Processando: documento.pdf
+2025-09-19 23:14:32,671 - INFO - Extraindo texto de: pdfs_input/documento.pdf
+2025-09-19 23:14:32,692 - INFO - Processando com Ollama...
+2025-09-19 23:14:52,431 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-09-19 23:14:52,432 - INFO - Dados extraídos com sucesso
+2025-09-19 23:14:52,432 - ERROR - ❌ Erro ao processar documento.pdf: cannot access local variable 're' where it is not associated with a value
+2025-09-19 23:18:00,177 - INFO - HTTP Request: GET http://127.0.0.1:11434/api/tags "HTTP/1.1 200 OK"
+2025-09-19 23:18:00,178 - INFO - 🚀 Iniciando processamento em lote...
+2025-09-19 23:18:00,179 - INFO - 🔍 Processando: documento.pdf
+2025-09-19 23:18:00,179 - INFO - Extraindo texto de: pdfs_input/documento.pdf
+2025-09-19 23:18:00,206 - INFO - Processando com Ollama...
+2025-09-19 23:18:10,312 - INFO - HTTP Request: POST http://127.0.0.1:11434/api/generate "HTTP/1.1 200 OK"
+2025-09-19 23:18:10,313 - ERROR - Erro ao decodificar JSON: Extra data: line 16 column 1 (char 440)
+2025-09-19 23:18:10,313 - INFO - ✅ Processado: documento.pdf

@@ -1,0 +1,14 @@
+{
+  "timestamp_inicio": "2025-09-19T23:18:00.179360",
+  "total_arquivos": 1,
+  "arquivos_processados": [
+    "documento_dados.json"
+  ],
+  "erros": [],
+  "estatisticas": {
+    "sucessos": 1,
+    "falhas": 0,
+    "com_alertas": 0
+  },
+  "timestamp_fim": "2025-09-19T23:18:10.313799"
+}
